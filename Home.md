@@ -44,7 +44,7 @@ https://gsskm.gss.com.tw/survey/a/c34038b0-3021-4996-84a5-7b4e7206cdad 
 
 ### 課程規劃
 ##### Day 1
-**課程目的：**如何利用GSS 的bot builder平台-C.ai 設計機器人
+**課程目的：** 如何利用GSS 的bot builder平台-C.ai 設計機器人
 **課程大綱：**
 1. 機器人腳本建立與進階設定
 2. 動手實做
@@ -53,7 +53,7 @@ https://gsskm.gss.com.tw/survey/a/c34038b0-3021-4996-84a5-7b4e7206cdad 
 5. 意圖解析設計與管理
 
 ##### Day 2
-**課程目的：**了解及應用微軟人工智慧，並學習如何將機器人服務部署到Microsoft Azure與Teams平台
+**課程目的：** 了解及應用微軟人工智慧，並學習如何將機器人服務部署到Microsoft Azure與Teams平台
 **課程大綱：**
 1. 甚麼是人工智慧？
 2. 斷開語言間的鎖鏈！自然語言處理
